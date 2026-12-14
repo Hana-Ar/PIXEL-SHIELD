@@ -1,0 +1,177 @@
+/* =========================================================
+   PIXEL SHIELD - THEME (dark = defaut, light)
+   Charge APRES App.css et soc.css (voir App.jsx).
+   ========================================================= */
+
+:root,
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #080c12;
+  --sidebar: #0b1018;
+  --card: #0f151e;
+  --card-hover: #141c28;
+  --border: #1d2736;
+  --border-light: #2a374a;
+
+  --text: #eef2f8;
+  --text-secondary: #9aa8bc;
+  --text-muted: #7384a0;
+
+  --blue: #8da2ff;
+  --blue-dark: #5b73e8;
+  --btn-1: #5f77ee;
+  --btn-2: #4a60d0;
+
+  --input-bg: #0b1119;
+  --track: #1a2433;
+  --tooltip-bg: #0a0f16;
+
+  --c-red: #f87171;
+  --c-red-soft: #fca5a5;
+  --c-yellow: #fbbf24;
+  --c-green: #4ade80;
+  --c-green-soft: #86efac;
+  --c-orange: #fb923c;
+  --c-blue: #8da2ff;
+
+  --sev-critical: #ef4444;
+  --sev-high: #f97316;
+  --sev-medium: #eab308;
+  --sev-low: #60a5fa;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --bg: #f3f5f9;
+  --sidebar: #ffffff;
+  --card: #ffffff;
+  --card-hover: #f1f4f9;
+  --border: #dde3ec;
+  --border-light: #c8d1de;
+
+  --text: #101828;
+  --text-secondary: #475467;
+  --text-muted: #667085;
+
+  --blue: #3b53d9;
+  --blue-dark: #2a3fb8;
+  --btn-1: #4a62e6;
+  --btn-2: #3b53d9;
+
+  --input-bg: #f7f9fc;
+  --track: #e4e9f1;
+  --tooltip-bg: #ffffff;
+
+  --c-red: #b42318;
+  --c-red-soft: #b42318;
+  --c-yellow: #93560a;
+  --c-green: #067647;
+  --c-green-soft: #067647;
+  --c-orange: #b54708;
+  --c-blue: #3b53d9;
+
+  --sev-critical: #d92d20;
+  --sev-high: #ea580c;
+  --sev-medium: #ca8a04;
+  --sev-low: #2563eb;
+  --shadow: 0 8px 24px rgba(16, 24, 40, 0.1);
+}
+
+body,
+.sidebar,
+.panel,
+.dashboard-header {
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text-secondary);
+  transition: 0.2s ease;
+}
+
+.theme-toggle:hover {
+  border-color: var(--border-light);
+  color: var(--text);
+  background: var(--card-hover);
+}
+
+:root[data-theme="light"] ::-webkit-scrollbar-thumb {
+  background: #c3ccda;
+}
+
+:root[data-theme="light"] .panel,
+:root[data-theme="light"] .alert-card,
+:root[data-theme="light"] .stat-card {
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+}
+
+:root[data-theme="light"] .soc-tooltip {
+  box-shadow: var(--shadow);
+}
+
+.primary-button,
+.auth-button {
+  color: #ffffff;
+}
+
+/* ---------- Login / Register : carte et textes selon le theme ---------- */
+
+.auth-page .auth-card {
+  background: var(--card);
+}
+
+:root[data-theme="light"] .auth-page .auth-card {
+  box-shadow: var(--shadow);
+}
+
+.auth-card .form-group input:focus {
+  background: var(--input-bg);
+}
+
+/* Message d'erreur : l'ancienne regle ".auth-error span" enfermait le texte dans un rond de 17px */
+.auth-card .auth-error {
+  align-items: center;
+}
+
+.auth-card .auth-error svg {
+  flex-shrink: 0;
+}
+
+.auth-card .auth-error span {
+  display: block;
+  flex: 1;
+  width: auto;
+  min-width: 0;
+  height: auto;
+  border-radius: 0;
+  background: none;
+  color: var(--c-red);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* "Don't have an account? Create one" */
+.auth-card .auth-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.auth-card .auth-footer a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
