@@ -101,9 +101,6 @@ Frontend : http://localhost:5173
 - Gestion des utilisateurs.
 - Surveillance de la sécurité.
 
-## Démonstration
-
-Vidéo de démonstration : à compléter.
 
 ## Projet stage d'initiation
 
